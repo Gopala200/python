@@ -3,7 +3,7 @@
 
 
 📊 Student Report Generator (Python Mini Project)
-📌 Project Overview
+
 
 The Student Report Generator is a simple Python-based mini project designed to demonstrate core programming concepts. It collects student details, calculates total and average marks, determines pass/fail status, and saves the report to a file.
 
