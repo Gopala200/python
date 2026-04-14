@@ -1,0 +1,7 @@
+
+Name: & C:/Users/acer/AppData/Local/Python/pythoncore-3.14-64/python.exe e:/python/projects.py
+Roll: 50
+Total: 148
+Average: 49.333333333333336
+Result: PASS
+----------------------
